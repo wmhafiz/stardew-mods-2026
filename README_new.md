@@ -1,7 +1,7 @@
 # Stardew Valley Mods - Optimized Configuration
 
 **Date:** 2025-05-24
-**Status:** Optimized for Steam Deck/Controller Play (v3.2)
+**Status:** Optimized for Steam Deck/Controller Play (v3.3)
 
 ---
 
@@ -26,7 +26,7 @@ Xbox/Steam Deck Controller Layout:
 
    DPadUp    - ChestsAnywhere (Open Chest Menu)
    DPadLeft  - AutoHealAndEnergize (Open Food Bag)
-   DPadDown  - AutomaticTodoList (Auto Todo List)
+   DPadDown  - AutomaticTodoList (Auto Todo List) + LookupAnything (Info Lookup)
    DPadRight - DepthsDisplay + DataLayers + Automate (Overlays)
 
  R3 (RightStick click) - Quick Stack
@@ -40,7 +40,7 @@ Xbox/Steam Deck Controller Layout:
 |-----------|---------|----------|
 | **DPadUp** | ChestsAnywhere | Open Chest Menu (access any chest remotely) |
 | **DPadLeft** | AutoHealAndEnergize | Open Food Bag (auto-eats when low HP/stamina) |
-| **DPadDown** | AutomaticTodoList | Toggle Auto Todo List |
+| **DPadDown** | AutomaticTodoList, LookupAnything | Toggle Auto Todo List / Info Lookup |
 | **DPadRight** | DepthsDisplay, DataLayers, Automate | Toggle Overlays (mines info, farm layers, automation) |
 
 ---
@@ -62,7 +62,7 @@ Xbox/Steam Deck Controller Layout:
 
 ---
 
-### DPadDown - AutomaticTodoList
+### DPadDown - AutomaticTodoList + LookupAnything
 
 **AutomaticTodoList** - Auto-populated todo list that tracks:
 - Waterable crops
@@ -71,10 +71,18 @@ Xbox/Steam Deck Controller Layout:
 - Daily quests
 - And more!
 
+**LookupAnything** - Press F1 or DPadDown on any item/NPC to see detailed info:
+- NPC gift tastes, birthdays, relationships
+- Crop harvest times, quality chances
+- Item prices, recipes, spawn conditions
+- And much more!
+
 | Input | Key | Button |
 |-------|-----|--------|
-| Keyboard | X | - |
+| Keyboard | X (Todo) / F1 (Lookup) | - |
 | Controller | - | DPadDown |
+
+**Note:** Hold DPadDown to toggle AutomaticTodoList, press briefly on an item/NPC for LookupAnything info.
 
 ---
 
@@ -88,22 +96,6 @@ Xbox/Steam Deck Controller Layout:
 | Controller | - | DPadLeft |
 
 **Features:** Auto-eats when low, customizable food priority.
-
----
-
-### DPadDown - AutomaticTodoList
-
-**AutomaticTodoList** - Auto-populated todo list that tracks:
-- Waterable crops
-- Harvestable crops
-- Ready machines
-- Daily quests
-- And more!
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | X | - |
-| Controller | - | DPadDown |
 
 ---
 
@@ -162,7 +154,7 @@ Xbox/Steam Deck Controller Layout:
 |-----------|----------|-----|
 | **DPadUp** | Open Chest Menu | ChestsAnywhere |
 | **DPadLeft** | Open Food Bag | AutoHealAndEnergize |
-| **DPadDown** | Toggle Auto Todo List | AutomaticTodoList |
+| **DPadDown** | Toggle Todo List / Info Lookup | AutomaticTodoList, LookupAnything |
 | **DPadRight** | Toggle Overlays | DepthsDisplay, DataLayers, Automate |
 
 ### Other Mod Buttons
@@ -179,11 +171,11 @@ Xbox/Steam Deck Controller Layout:
 |-----|-----|--------|
 | **K** | ConvenientInventory | Quick Stack |
 | **B** | ChestsAnywhere | Open Chest Menu |
-| **F1** | LookupAnything | Info Lookup |
+| **F1** | LookupAnything | Info Lookup (also DPadDown) |
 | **C** | MH Categories Chest | Send to Category |
 | **H** | DepthsDisplay | Toggle Depth Display |
 | **L** | ToDew | Open To-Do List |
-| **X** | ExperienceBars / AutomaticTodoList | Toggle XP Bars / Toggle Auto Todo |
+| **X** | AutomaticTodoList | Toggle Auto Todo |
 | **G** | AutoHealAndEnergize | Open Food Bag |
 | **U** | Automate | Toggle Automation Overlay |
 | **F8** | CropEncyclopedia | Open Crop Info |
@@ -197,9 +189,7 @@ Xbox/Steam Deck Controller Layout:
 
 | Mod | Key | What It Does |
 |-----|-----|--------------|
-| **ExperienceBars** | X | Toggle XP bars (keyboard only) |
 | **ToDew** | L | Manual todo/reminder list (keyboard only) |
-| **LookupAnything** | F1 | Press F1 on any item/NPC to see detailed info |
 | **MH Categories Chest** | C | Sends items to matching category chests |
 | **MH Custom Categories** | Q | Quick add items to custom categories |
 | **CropEncyclopedia** | F8 | Reference guide for all crops |
@@ -285,15 +275,19 @@ Essential for farm planning:
 
 ---
 
-### ExperienceBars (Keyboard - X)
-
-Shows XP progress for all skills at a glance. Press X to toggle on/off.
-
----
-
 ### ToDew (Keyboard - L)
 
 Manual todo/reminder list. Add your own tasks and reminders. Press L to toggle.
+
+---
+
+### LookupAnything (DPadDown / F1)
+
+Press F1 or DPadDown on any item/NPC to see detailed info:
+- NPC gift tastes, birthdays, relationships
+- Crop harvest times, quality chances
+- Item prices, recipes, spawn conditions
+- And much more!
 
 ---
 
@@ -333,7 +327,7 @@ Each overlay appears in a different screen position, so you can have multiple op
 
 ### Want to use LookupAnything on controller?
 
-LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller button if needed.
+LookupAnything now supports DPadDown! Press DPadDown on any item/NPC to see detailed info.
 
 ---
 
@@ -344,19 +338,18 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 1. **ChestsAnywhere/config.json** - DPadUp
 2. **AutoHealAndEnergize/config.json** - DPadLeft
 3. **AutomaticTodoList/config.json** - DPadDown
-4. **DepthsDisplay/config.json** - DPadRight
-5. **DataLayers/config.json** - DPadRight
-6. **Automate/config.json** - DPadRight
+4. **LookupAnything/config.json** - DPadDown
+5. **DepthsDisplay/config.json** - DPadRight
+6. **DataLayers/config.json** - DPadRight
+7. **Automate/config.json** - DPadRight
 
 ### Other Controller Bindings
 
-7. **ConvenientInventory/config.json** - RightStick (R3)
+8. **ConvenientInventory/config.json** - RightStick (R3)
 
 ### Keyboard-Only (No Controller)
 
-- ExperienceBars (X)
 - ToDew (L)
-- LookupAnything (F1)
 - MH Categories Chest (C)
 - MH Custom Categories (Q)
 - CropEncyclopedia (F8)
@@ -372,7 +365,8 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 - **Commit 4 (c5d293c):** README update
 - **Commit 5 (0a869bf):** v3 - DPad layout
 - **Commit 6 (7e3c1c1):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
-- **Commit 7 (pending):** v3.2 - AutoHealAndEnergize added to DPadLeft
+- **Commit 7 (44229c1):** v3.2 - AutoHealAndEnergize added to DPadLeft
+- **Commit 8 (pending):** v3.3 - LookupAnything added to DPadDown, removed ExperienceBars/ExperienceUpdates/OneButtonCancelMod/SkipIntro
 
 ---
 
