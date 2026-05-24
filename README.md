@@ -36,11 +36,11 @@ Xbox/Steam Deck Controller Layout:
 
 ## DPad Controller Mappings
 
-| Direction | Mod(s) | Function |
-|-----------|---------|----------|
-| **DPadUp** | ChestsAnywhere | Open Chest Menu (access any chest remotely) |
-| **DPadLeft** | AutoHealAndEnergize | Open Food Bag (auto-eats when low HP/stamina) |
-| **DPadDown** | AutomaticTodoList, LookupAnything | Toggle Auto Todo List / Info Lookup |
+| Direction     | Mod(s)                              | Function                                              |
+| ------------- | ----------------------------------- | ----------------------------------------------------- |
+| **DPadUp**    | ChestsAnywhere                      | Open Chest Menu (access any chest remotely)           |
+| **DPadLeft**  | AutoHealAndEnergize                 | Open Food Bag (auto-eats when low HP/stamina)         |
+| **DPadDown**  | AutomaticTodoList, LookupAnything   | Toggle Auto Todo List / Info Lookup                   |
 | **DPadRight** | DepthsDisplay, DataLayers, Automate | Toggle Overlays (mines info, farm layers, automation) |
 
 ---
@@ -51,12 +51,13 @@ Xbox/Steam Deck Controller Layout:
 
 **What it does:** Access any chest from anywhere in the world. Open, search, organize, and manage chests remotely.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | B | - |
-| Controller | - | DPadUp |
+| Input      | Key | Button |
+| ---------- | --- | ------ |
+| Keyboard   | B   | -      |
+| Controller | -   | DPadUp |
 
 **Additional Controls:**
+
 - Left/LeftShoulder: Previous chest
 - Right/RightShoulder: Next chest
 
@@ -65,6 +66,7 @@ Xbox/Steam Deck Controller Layout:
 ### DPadDown - AutomaticTodoList + LookupAnything
 
 **AutomaticTodoList** - Auto-populated todo list that tracks:
+
 - Waterable crops
 - Harvestable crops
 - Ready machines
@@ -72,15 +74,16 @@ Xbox/Steam Deck Controller Layout:
 - And more!
 
 **LookupAnything** - Press F1 or DPadDown on any item/NPC to see detailed info:
+
 - NPC gift tastes, birthdays, relationships
 - Crop harvest times, quality chances
 - Item prices, recipes, spawn conditions
 - And much more!
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | X (Todo) / F1 (Lookup) | - |
-| Controller | - | DPadDown |
+| Input      | Key                    | Button   |
+| ---------- | ---------------------- | -------- |
+| Keyboard   | X (Todo) / F1 (Lookup) | -        |
+| Controller | -                      | DPadDown |
 
 **Note:** Hold DPadDown to toggle AutomaticTodoList, press briefly on an item/NPC for LookupAnything info.
 
@@ -90,10 +93,10 @@ Xbox/Steam Deck Controller Layout:
 
 **AutoHealAndEnergize** - Automatically eats food when health/stamina drops below 25%. Also opens your food bag manually.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | G | - |
-| Controller | - | DPadLeft |
+| Input      | Key | Button   |
+| ---------- | --- | -------- |
+| Keyboard   | G   | -        |
+| Controller | -   | DPadLeft |
 
 **Features:** Auto-eats when low, customizable food priority.
 
@@ -107,12 +110,13 @@ Xbox/Steam Deck Controller Layout:
 
 **Automate** - Connect machines to chests for automatic item transfer.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | H / F2 / U | - |
-| Controller | - | DPadRight |
+| Input      | Key        | Button    |
+| ---------- | ---------- | --------- |
+| Keyboard   | H / F2 / U | -         |
+| Controller | -          | DPadRight |
 
 **DataLayers Additional Controls (when overlay is open):**
+
 - LeftShoulder: Previous layer
 - RightShoulder: Next layer
 
@@ -122,10 +126,10 @@ Xbox/Steam Deck Controller Layout:
 
 **What it does:** Instantly stacks all items in your inventory into nearby chests.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | K | - |
-| Controller | - | RightStick (R3 click) |
+| Input      | Key | Button                |
+| ---------- | --- | --------------------- |
+| Keyboard   | K   | -                     |
+| Controller | -   | RightStick (R3 click) |
 
 **Usage:** Press anywhere (in inventory or gameplay) to quick stack items to nearby chests.
 
@@ -133,16 +137,16 @@ Xbox/Steam Deck Controller Layout:
 
 ## Vanilla Controls (Preserved)
 
-| Button | Function |
-|--------|----------|
-| **A** | Action / Use Tool (unchanged) |
-| **B** | Inventory Menu (unchanged) |
-| **X** | Switch Tools (unchanged) |
-| **Y** | Crafting Menu (unchanged - or access via inventory) |
-| **Start** | Pause Menu (unchanged) |
-| **Back** | Map (unchanged) |
-| **LB/LT** | (varies by context) |
-| **RB/RT** | (varies by context) |
+| Button    | Function                                            |
+| --------- | --------------------------------------------------- |
+| **A**     | Action / Use Tool (unchanged)                       |
+| **B**     | Inventory Menu (unchanged)                          |
+| **X**     | Switch Tools (unchanged)                            |
+| **Y**     | Crafting Menu (unchanged - or access via inventory) |
+| **Start** | Pause Menu (unchanged)                              |
+| **Back**  | Map (unchanged)                                     |
+| **LB/LT** | (varies by context)                                 |
+| **RB/RT** | (varies by context)                                 |
 
 ---
 
@@ -150,50 +154,50 @@ Xbox/Steam Deck Controller Layout:
 
 ### DPad Functions
 
-| Direction | Function | Mod |
-|-----------|----------|-----|
-| **DPadUp** | Open Chest Menu | ChestsAnywhere |
-| **DPadLeft** | Open Food Bag | AutoHealAndEnergize |
-| **DPadDown** | Toggle Todo List / Info Lookup | AutomaticTodoList, LookupAnything |
-| **DPadRight** | Toggle Overlays | DepthsDisplay, DataLayers, Automate |
+| Direction     | Function                       | Mod                                 |
+| ------------- | ------------------------------ | ----------------------------------- |
+| **DPadUp**    | Open Chest Menu                | ChestsAnywhere                      |
+| **DPadLeft**  | Open Food Bag                  | AutoHealAndEnergize                 |
+| **DPadDown**  | Toggle Todo List / Info Lookup | AutomaticTodoList, LookupAnything   |
+| **DPadRight** | Toggle Overlays                | DepthsDisplay, DataLayers, Automate |
 
 ### Other Mod Buttons
 
-| Button | Function | Mod |
-|--------|----------|-----|
+| Button              | Function    | Mod                 |
+| ------------------- | ----------- | ------------------- |
 | **R3 (RightStick)** | Quick Stack | ConvenientInventory |
 
 ---
 
 ## Complete Keyboard Reference
 
-| Key | Mod | Action |
-|-----|-----|--------|
-| **K** | ConvenientInventory | Quick Stack |
-| **B** | ChestsAnywhere | Open Chest Menu |
-| **F1** | LookupAnything | Info Lookup (also DPadDown) |
-| **C** | MH Categories Chest | Send to Category |
-| **H** | DepthsDisplay | Toggle Depth Display |
-| **L** | ToDew | Open To-Do List |
-| **X** | AutomaticTodoList | Toggle Auto Todo |
-| **G** | AutoHealAndEnergize | Open Food Bag |
-| **U** | Automate | Toggle Automation Overlay |
-| **F8** | CropEncyclopedia | Open Crop Info |
-| **F2** | DataLayers | Toggle Data Layers |
-| **Delete** | ItsStardewTime | Freeze Time |
-| **Q** | MH Custom Categories | Quick Add |
+| Key        | Mod                  | Action                      |
+| ---------- | -------------------- | --------------------------- |
+| **K**      | ConvenientInventory  | Quick Stack                 |
+| **B**      | ChestsAnywhere       | Open Chest Menu             |
+| **F1**     | LookupAnything       | Info Lookup (also DPadDown) |
+| **C**      | MH Categories Chest  | Send to Category            |
+| **H**      | DepthsDisplay        | Toggle Depth Display        |
+| **L**      | ToDew                | Open To-Do List             |
+| **X**      | AutomaticTodoList    | Toggle Auto Todo            |
+| **G**      | AutoHealAndEnergize  | Open Food Bag               |
+| **U**      | Automate             | Toggle Automation Overlay   |
+| **F8**     | CropEncyclopedia     | Open Crop Info              |
+| **F2**     | DataLayers           | Toggle Data Layers          |
+| **Delete** | ItsStardewTime       | Freeze Time                 |
+| **Q**      | MH Custom Categories | Quick Add                   |
 
 ---
 
 ## Keyboard-Only Mods (No Controller Binding)
 
-| Mod | Key | What It Does |
-|-----|-----|--------------|
-| **ToDew** | L | Manual todo/reminder list (keyboard only) |
-| **MH Categories Chest** | C | Sends items to matching category chests |
-| **MH Custom Categories** | Q | Quick add items to custom categories |
-| **CropEncyclopedia** | F8 | Reference guide for all crops |
-| **ItsStardewTime** | Delete | Freeze time, control game speed |
+| Mod                      | Key    | What It Does                              |
+| ------------------------ | ------ | ----------------------------------------- |
+| **ToDew**                | L      | Manual todo/reminder list (keyboard only) |
+| **MH Categories Chest**  | C      | Sends items to matching category chests   |
+| **MH Custom Categories** | Q      | Quick add items to custom categories      |
+| **CropEncyclopedia**     | F8     | Reference guide for all crops             |
+| **ItsStardewTime**       | Delete | Freeze time, control game speed           |
 
 ---
 
@@ -201,29 +205,29 @@ Xbox/Steam Deck Controller Layout:
 
 ### Farming Automation
 
-| Mod | What It Does |
-|-----|--------------|
-| **AutoAxe** | Automatically chop trees within range |
-| **AutoHoe** | Automatically till soil |
-| **AutoScythe** | Automatically harvest crops/forage |
-| **AutoWateringCan** | Automatically water crops |
-| **AutoPickaxe** | Automatically mine ores |
-| **SmartSprinkler** | A.I. sprinkler that plants, waters, fertilizes |
+| Mod                 | What It Does                                   |
+| ------------------- | ---------------------------------------------- |
+| **AutoAxe**         | Automatically chop trees within range          |
+| **AutoHoe**         | Automatically till soil                        |
+| **AutoScythe**      | Automatically harvest crops/forage             |
+| **AutoWateringCan** | Automatically water crops                      |
+| **AutoPickaxe**     | Automatically mine ores                        |
+| **SmartSprinkler**  | A.I. sprinkler that plants, waters, fertilizes |
 
 ### Combat & Mining
 
-| Mod | What It Does |
-|-----|--------------|
-| **AutoCombat** | Automatically attack nearby enemies |
+| Mod                     | What It Does                                 |
+| ----------------------- | -------------------------------------------- |
+| **AutoCombat**          | Automatically attack nearby enemies          |
 | **SkullCavernElevator** | Adds elevator every 5 levels in Skull Cavern |
 
 ### Visual & Information
 
-| Mod | What It Does |
-|-----|--------------|
-| **UIInfoSuite2Alt** | Shows luck, birthdays, item prices, machine status on screen |
-| **AlwaysShowBarValues** | Shows exact health/stamina numbers |
-| **NPCMapLocations** | Shows NPC locations on map (press Tab) |
+| Mod                     | What It Does                                                 |
+| ----------------------- | ------------------------------------------------------------ |
+| **UIInfoSuite2Alt**     | Shows luck, birthdays, item prices, machine status on screen |
+| **AlwaysShowBarValues** | Shows exact health/stamina numbers                           |
+| **NPCMapLocations**     | Shows NPC locations on map (press Tab)                       |
 
 ---
 
@@ -232,6 +236,7 @@ Xbox/Steam Deck Controller Layout:
 ### ChestsAnywhere (DPadUp)
 
 The ultimate chest management mod. Access any chest from anywhere:
+
 - Search across all chests
 - Organize items by category
 - Sort items with one button
@@ -244,6 +249,7 @@ The ultimate chest management mod. Access any chest from anywhere:
 ### ConvenientInventory (RightStick)
 
 Quickly manage your inventory:
+
 - Press R3 to quick stack to nearby chests
 - Press Alt to favorite items (highlighted in gold)
 
@@ -254,6 +260,7 @@ Quickly manage your inventory:
 ### Automate (DPadRight)
 
 Set up automated farms:
+
 1. Place chest next to machine
 2. Press DPadRight to see overlay
 3. Connect chests to machines
@@ -266,6 +273,7 @@ Set up automated farms:
 ### DataLayers (DPadRight)
 
 Essential for farm planning:
+
 - See which crops need water
 - Check sprinkler coverage
 - View tillable tiles
@@ -284,6 +292,7 @@ Manual todo/reminder list. Add your own tasks and reminders. Press L to toggle.
 ### LookupAnything (DPadDown / F1)
 
 Press F1 or DPadDown on any item/NPC to see detailed info:
+
 - NPC gift tastes, birthdays, relationships
 - Crop harvest times, quality chances
 - Item prices, recipes, spawn conditions
@@ -320,6 +329,7 @@ Make sure SMAPI is installed and mods are loaded. Each mod responds to its DPad 
 ### Multiple mods on same button?
 
 Each overlay appears in a different screen position, so you can have multiple open without conflict:
+
 - **AutomaticTodoList** at custom position
 - **DataLayers** at top-left
 - **DepthsDisplay** at top-left (different layer)
@@ -367,8 +377,9 @@ LookupAnything now supports DPadDown! Press DPadDown on any item/NPC to see deta
 - **Commit 6 (7e3c1c1):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
 - **Commit 7 (44229c1):** v3.2 - AutoHealAndEnergize added to DPadLeft
 - **Commit 8 (8923baf):** v3.3 - LookupAnything added to DPadDown, removed ExperienceBars/ExperienceUpdates/OneButtonCancelMod/SkipIntro
+- **Commit 9 (a982b2d):** README git hash update
 
 ---
 
-*See README_old.md for the original configuration*
-*See Keybinding_Conflict_Report.md for full analysis*
+_See README_old.md for the original configuration_
+_See Keybinding_Conflict_Report.md for full analysis_
