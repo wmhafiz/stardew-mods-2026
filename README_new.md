@@ -366,7 +366,7 @@ LookupAnything now supports DPadDown! Press DPadDown on any item/NPC to see deta
 - **Commit 5 (0a869bf):** v3 - DPad layout
 - **Commit 6 (7e3c1c1):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
 - **Commit 7 (44229c1):** v3.2 - AutoHealAndEnergize added to DPadLeft
-- **Commit 8 (pending):** v3.3 - LookupAnything added to DPadDown, removed ExperienceBars/ExperienceUpdates/OneButtonCancelMod/SkipIntro
+- **Commit 8 (8923baf):** v3.3 - LookupAnything added to DPadDown, removed ExperienceBars/ExperienceUpdates/OneButtonCancelMod/SkipIntro
 
 ---
 
