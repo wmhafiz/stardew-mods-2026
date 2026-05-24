@@ -1,7 +1,7 @@
 # Stardew Valley Mods - Optimized Configuration
 
 **Date:** 2025-05-24
-**Status:** Optimized for Steam Deck/Controller Play (v3 - DPad Layout)
+**Status:** Optimized for Steam Deck/Controller Play (v3.1 - Updated DPad)
 
 ---
 
@@ -25,8 +25,8 @@ Xbox/Steam Deck Controller Layout:
  vanilla none vanilla vanilla
 
    DPadUp    - ChestsAnywhere (Open Chest Menu)
-   DPadLeft  - ExperienceBars (Toggle XP Bars)
-   DPadDown  - ToDew + AutomaticTodoList (Todo Lists)
+   DPadLeft  - (unused)
+   DPadDown  - AutomaticTodoList (Auto Todo List)
    DPadRight - DepthsDisplay + DataLayers + Automate (Overlays)
 
  R3 (RightStick click) - Quick Stack
@@ -39,8 +39,8 @@ Xbox/Steam Deck Controller Layout:
 | Direction | Mod(s) | Function |
 |-----------|---------|----------|
 | **DPadUp** | ChestsAnywhere | Open Chest Menu (access any chest remotely) |
-| **DPadLeft** | ExperienceBars | Toggle XP Bars (show/hide skill progress) |
-| **DPadDown** | ToDew, AutomaticTodoList | Toggle Todo Lists (manual + auto tasks) |
+| **DPadLeft** | (unused) | - |
+| **DPadDown** | AutomaticTodoList | Toggle Auto Todo List |
 | **DPadRight** | DepthsDisplay, DataLayers, Automate | Toggle Overlays (mines info, farm layers, automation) |
 
 ---
@@ -62,22 +62,7 @@ Xbox/Steam Deck Controller Layout:
 
 ---
 
-### DPadLeft - ExperienceBars
-
-**What it does:** Shows experience bars for all skills (Farming, Mining, Foraging, Fishing, Combat, Luck).
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | X | - |
-| Controller | - | DPadLeft |
-
-**Usage:** Press to toggle visibility. Shows exact XP progress toward next level.
-
----
-
-### DPadDown - ToDew + AutomaticTodoList
-
-**ToDew** - Manual todo/reminder list. Track daily tasks like watering, feeding animals, checking bundles.
+### DPadDown - AutomaticTodoList
 
 **AutomaticTodoList** - Auto-populated todo list that tracks:
 - Waterable crops
@@ -88,10 +73,8 @@ Xbox/Steam Deck Controller Layout:
 
 | Input | Key | Button |
 |-------|-----|--------|
-| Keyboard | L / X | - |
+| Keyboard | X | - |
 | Controller | - | DPadDown |
-
-Both mods share the same button - each shows its list in a different position.
 
 ---
 
@@ -149,8 +132,8 @@ Both mods share the same button - each shows its list in a different position.
 | Direction | Function | Mod |
 |-----------|----------|-----|
 | **DPadUp** | Open Chest Menu | ChestsAnywhere |
-| **DPadLeft** | Toggle XP Bars | ExperienceBars |
-| **DPadDown** | Toggle Todo Lists | ToDew, AutomaticTodoList |
+| **DPadLeft** | (unused) | - |
+| **DPadDown** | Toggle Auto Todo List | AutomaticTodoList |
 | **DPadRight** | Toggle Overlays | DepthsDisplay, DataLayers, Automate |
 
 ### Other Mod Buttons
@@ -185,7 +168,9 @@ Both mods share the same button - each shows its list in a different position.
 
 | Mod | Key | What It Does |
 |-----|-----|--------------|
-| **LookupAnything** | F1 | Press F1 on any item/NPC to see detailed info (crop times, gift tastes, prices, etc.) |
+| **ExperienceBars** | X | Toggle XP bars (keyboard only) |
+| **ToDew** | L | Manual todo/reminder list (keyboard only) |
+| **LookupAnything** | F1 | Press F1 on any item/NPC to see detailed info |
 | **MH Categories Chest** | C | Sends items to matching category chests |
 | **MH Custom Categories** | Q | Quick add items to custom categories |
 | **CropEncyclopedia** | F8 | Reference guide for all crops |
@@ -272,17 +257,21 @@ Essential for farm planning:
 
 ---
 
-### ExperienceBars (DPadLeft)
+### ExperienceBars (Keyboard - X)
 
-Shows XP progress for all skills at a glance. Toggle on/off anytime.
+Shows XP progress for all skills at a glance. Press X to toggle on/off.
 
 ---
 
-### ToDew + AutomaticTodoList (DPadDown)
+### ToDew (Keyboard - L)
 
-Two complementary todo systems:
-- **ToDew:** Add your own manual tasks and reminders
-- **AutomaticTodoList:** Auto-detects crops, machines, quests, and more
+Manual todo/reminder list. Add your own tasks and reminders. Press L to toggle.
+
+---
+
+### AutomaticTodoList (DPadDown)
+
+Auto-detects crops, machines, quests, and more. Press DPadDown on controller to toggle.
 
 ---
 
@@ -301,7 +290,6 @@ Make sure SMAPI is installed and mods are loaded. Each mod responds to its DPad 
 ### Multiple mods on same button?
 
 Each overlay appears in a different screen position, so you can have multiple open without conflict:
-- **ToDew** appears at bottom of screen
 - **AutomaticTodoList** at custom position
 - **DataLayers** at top-left
 - **DepthsDisplay** at top-left (different layer)
@@ -318,19 +306,19 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 ### DPad Mappings
 
 1. **ChestsAnywhere/config.json** - DPadUp
-2. **ExperienceBars/config.json** - DPadLeft
-3. **ToDew/config.json** - DPadDown
-4. **AutomaticTodoList/config.json** - DPadDown
-5. **DepthsDisplay/config.json** - DPadRight
-6. **DataLayers/config.json** - DPadRight
-7. **Automate/config.json** - DPadRight
+2. **AutomaticTodoList/config.json** - DPadDown
+3. **DepthsDisplay/config.json** - DPadRight
+4. **DataLayers/config.json** - DPadRight
+5. **Automate/config.json** - DPadRight
 
 ### Other Controller Bindings
 
-8. **ConvenientInventory/config.json** - RightStick (R3)
+6. **ConvenientInventory/config.json** - RightStick (R3)
 
 ### Keyboard-Only (No Controller)
 
+- ExperienceBars (X)
+- ToDew (L)
 - LookupAnything (F1)
 - MH Categories Chest (C)
 - MH Custom Categories (Q)
@@ -346,7 +334,8 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 - **Commit 2 (8a9fa5b):** First optimization (had conflicts)
 - **Commit 3 (1008d1b):** v2 - Fixed conflicts, consolidated UI toggle
 - **Commit 4 (c5d293c):** README update
-- **Commit 5 (pending):** v3 - DPad layout (full DPad utilization)
+- **Commit 5 (0a869bf):** v3 - DPad layout
+- **Commit 6 (pending):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
 
 ---
 

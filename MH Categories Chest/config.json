@@ -1,7 +1,7 @@
 {
   "DefaultStackRange": "Location",
   "NearbyTileRange": 5,
-  "SendByCategoryKey": "C",
+  "SendByCategoryKey": "C, RightStick",
   "AllowOverflowItems": true,
   "ShowCategoryNotifications": false,
   "ShowCacheNotifications": true,
