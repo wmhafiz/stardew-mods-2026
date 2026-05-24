@@ -4,7 +4,7 @@
   "ColorScheme": "Default",
   "LegendAlphaOnHover": 0.2,
   "Controls": {
-    "ToggleLayer": "F2",
+    "ToggleLayer": "F2, Back",
     "PrevLayer": "LeftControl, LeftShoulder",
     "NextLayer": "RightControl, RightShoulder"
   },

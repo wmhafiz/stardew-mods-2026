@@ -2,7 +2,7 @@
   "IsEnableQuickStack": true,
   "IsEnableQuickStackHotkey": true,
   "QuickStackKeyboardHotkey": "K",
-  "QuickStackControllerHotkey": "LeftStick",
+  "QuickStackControllerHotkey": "RightStick",
   "QuickStackRange": "5",
   "IsQuickStackOverflowItems": true,
   "IsQuickStackIgnoreItemQuality": false,

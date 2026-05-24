@@ -8,7 +8,7 @@
   "ReopenLastChest": true,
   "DefaultCategory": null,
   "Controls": {
-    "Toggle": "B",
+    "Toggle": "B, Y",
     "PrevChest": "Left, LeftShoulder",
     "NextChest": "Right, RightShoulder",
     "PrevCategory": "Up, LeftTrigger",

@@ -3,7 +3,7 @@
   "HudAnchor": "TopLeft",
   "HudMargin": 20,
   "GuiScale": 1.0,
-  "ToggleKey": "H",
+  "ToggleKey": "H, DPadUp",
   "FilterMenuKey": "R",
   "HudFilterActive": false,
   "HudFilterIncludeNames": [],

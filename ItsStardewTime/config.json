@@ -45,7 +45,7 @@
   "RelativeTimeSpeed": true,
   "Keys": {
     "VoteForPause": "Pause, Home",
-    "FreezeTime": "Delete",
+    "FreezeTime": "Delete, Start",
     "IncreaseTickInterval": "PageDown",
     "DecreaseTickInterval": "PageUp"
   },

@@ -1,6 +1,6 @@
 {
   "IsPanelVisible": false,
-  "ToggleTodoListKeybind": "X",
+  "ToggleTodoListKeybind": "X, RightStick",
   "PanelPosition": "10, 800",
   "VisibleItemCount": 10,
   "CheckBirthdays": true,
