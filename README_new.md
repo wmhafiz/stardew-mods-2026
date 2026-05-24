@@ -1,7 +1,7 @@
 # Stardew Valley Mods - Optimized Configuration
 
 **Date:** 2025-05-24
-**Status:** Optimized for Steam Deck/Controller Play (v3.1 - Updated DPad)
+**Status:** Optimized for Steam Deck/Controller Play (v3.2)
 
 ---
 
@@ -25,7 +25,7 @@ Xbox/Steam Deck Controller Layout:
  vanilla none vanilla vanilla
 
    DPadUp    - ChestsAnywhere (Open Chest Menu)
-   DPadLeft  - (unused)
+   DPadLeft  - AutoHealAndEnergize (Open Food Bag)
    DPadDown  - AutomaticTodoList (Auto Todo List)
    DPadRight - DepthsDisplay + DataLayers + Automate (Overlays)
 
@@ -39,7 +39,7 @@ Xbox/Steam Deck Controller Layout:
 | Direction | Mod(s) | Function |
 |-----------|---------|----------|
 | **DPadUp** | ChestsAnywhere | Open Chest Menu (access any chest remotely) |
-| **DPadLeft** | (unused) | - |
+| **DPadLeft** | AutoHealAndEnergize | Open Food Bag (auto-eats when low HP/stamina) |
 | **DPadDown** | AutomaticTodoList | Toggle Auto Todo List |
 | **DPadRight** | DepthsDisplay, DataLayers, Automate | Toggle Overlays (mines info, farm layers, automation) |
 
@@ -59,6 +59,35 @@ Xbox/Steam Deck Controller Layout:
 **Additional Controls:**
 - Left/LeftShoulder: Previous chest
 - Right/RightShoulder: Next chest
+
+---
+
+### DPadDown - AutomaticTodoList
+
+**AutomaticTodoList** - Auto-populated todo list that tracks:
+- Waterable crops
+- Harvestable crops
+- Ready machines
+- Daily quests
+- And more!
+
+| Input | Key | Button |
+|-------|-----|--------|
+| Keyboard | X | - |
+| Controller | - | DPadDown |
+
+---
+
+### DPadLeft - AutoHealAndEnergize
+
+**AutoHealAndEnergize** - Automatically eats food when health/stamina drops below 25%. Also opens your food bag manually.
+
+| Input | Key | Button |
+|-------|-----|--------|
+| Keyboard | G | - |
+| Controller | - | DPadLeft |
+
+**Features:** Auto-eats when low, customizable food priority.
 
 ---
 
@@ -132,7 +161,7 @@ Xbox/Steam Deck Controller Layout:
 | Direction | Function | Mod |
 |-----------|----------|-----|
 | **DPadUp** | Open Chest Menu | ChestsAnywhere |
-| **DPadLeft** | (unused) | - |
+| **DPadLeft** | Open Food Bag | AutoHealAndEnergize |
 | **DPadDown** | Toggle Auto Todo List | AutomaticTodoList |
 | **DPadRight** | Toggle Overlays | DepthsDisplay, DataLayers, Automate |
 
@@ -174,7 +203,6 @@ Xbox/Steam Deck Controller Layout:
 | **MH Categories Chest** | C | Sends items to matching category chests |
 | **MH Custom Categories** | Q | Quick add items to custom categories |
 | **CropEncyclopedia** | F8 | Reference guide for all crops |
-| **AutoHealAndEnergize** | G | Auto-eats food when low health/stamina |
 | **ItsStardewTime** | Delete | Freeze time, control game speed |
 
 ---
@@ -269,6 +297,14 @@ Manual todo/reminder list. Add your own tasks and reminders. Press L to toggle.
 
 ---
 
+### AutoHealAndEnergize (DPadLeft)
+
+Automatically eats food when health/stamina drops below 25%. Press G or DPadLeft to open food bag manually.
+
+**Features:** Auto-eats when low, customizable food priority.
+
+---
+
 ### AutomaticTodoList (DPadDown)
 
 Auto-detects crops, machines, quests, and more. Press DPadDown on controller to toggle.
@@ -306,14 +342,15 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 ### DPad Mappings
 
 1. **ChestsAnywhere/config.json** - DPadUp
-2. **AutomaticTodoList/config.json** - DPadDown
-3. **DepthsDisplay/config.json** - DPadRight
-4. **DataLayers/config.json** - DPadRight
-5. **Automate/config.json** - DPadRight
+2. **AutoHealAndEnergize/config.json** - DPadLeft
+3. **AutomaticTodoList/config.json** - DPadDown
+4. **DepthsDisplay/config.json** - DPadRight
+5. **DataLayers/config.json** - DPadRight
+6. **Automate/config.json** - DPadRight
 
 ### Other Controller Bindings
 
-6. **ConvenientInventory/config.json** - RightStick (R3)
+7. **ConvenientInventory/config.json** - RightStick (R3)
 
 ### Keyboard-Only (No Controller)
 
@@ -323,7 +360,6 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 - MH Categories Chest (C)
 - MH Custom Categories (Q)
 - CropEncyclopedia (F8)
-- AutoHealAndEnergize (G)
 - ItsStardewTime (Delete)
 
 ---
@@ -335,7 +371,8 @@ LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller 
 - **Commit 3 (1008d1b):** v2 - Fixed conflicts, consolidated UI toggle
 - **Commit 4 (c5d293c):** README update
 - **Commit 5 (0a869bf):** v3 - DPad layout
-- **Commit 6 (pending):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
+- **Commit 6 (7e3c1c1):** v3.1 - Updated DPad (ExperienceBars, ToDew keyboard-only)
+- **Commit 7 (pending):** v3.2 - AutoHealAndEnergize added to DPadLeft
 
 ---
 
