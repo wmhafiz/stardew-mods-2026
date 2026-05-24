@@ -1,0 +1,10 @@
+{
+  "enable": true,
+  "consumesStamina": false,
+  "insertAllSeedsOrFertilizersAtOnce": false,
+  "useSeedsToSow": true,
+  "useScytheToHarvest": true,
+  "useFertilizerTtoFertilize": true,
+  "useHoeToTillTheSoil": true,
+  "useWateringCanToWater": true
+}

@@ -1,0 +1,11 @@
+{
+  "ShowIcons": true,
+  "HudAnchor": "TopLeft",
+  "HudMargin": 20,
+  "GuiScale": 1.0,
+  "ToggleKey": "H",
+  "FilterMenuKey": "R",
+  "HudFilterActive": false,
+  "HudFilterIncludeNames": [],
+  "FilterPresets": []
+}

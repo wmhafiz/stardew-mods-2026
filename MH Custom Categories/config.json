@@ -1,0 +1,12 @@
+{
+  "Categories": [],
+  "EnableDebugLogs": false,
+  "AutoReloadOnFileChange": true,
+  "OpenEditorKey": "F6",
+  "QuickAddKey": "Q",
+  "BatchAddKey": "Y",
+  "DifferentiateByQuality": false,
+  "CreateDefaultCategories": false,
+  "SortOrder": "NameAsc",
+  "FavoriteCategories": []
+}

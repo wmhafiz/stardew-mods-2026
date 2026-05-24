@@ -1,0 +1,11 @@
+{
+  "EnableArtifacts": "true",
+  "EnableFertilizers": "false",
+  "EnableSprinklers": "false",
+  "EnableFences": "false",
+  "EnableSigns": "false",
+  "EnableTorches": "false",
+  "EnableTackle": "false",
+  "EnableChests": "false",
+  "EnableTotems": "false"
+}

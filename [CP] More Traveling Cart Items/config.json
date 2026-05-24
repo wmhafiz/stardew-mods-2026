@@ -1,0 +1,17 @@
+{
+  "ExtraVanillaItemsPercentage": "0.10",
+  "RareSVEItems": "false",
+  "SVEForagePercentage": "0.10",
+  "SVEFoodPercentage": "0.10",
+  "SVECropPercentage": "0.10",
+  "SVESaplingPercentage": "0.10",
+  "SVESeedPercentage": "0.10",
+  "SVEFishPercentage": "0.10",
+  "SVEMiscPercentage": "0.10",
+  "SVERarePercentage": "0.10",
+  "RSVForagePercentage": "0.10",
+  "RSVFoodPercentage": "0.10",
+  "RSVCropPercentage": "0.10",
+  "RSVSaplingPercentage": "0.10",
+  "RSVFishPercentage": "0.10"
+}

@@ -1,0 +1,21 @@
+{
+  "enable": true,
+  "autoSwitch": false,
+  "stopAutoSwitchAfterCombat": 1.0,
+  "effectOnMarkNodes": true,
+  "switchToolKeepMark": false,
+  "effectOnWeeds": true,
+  "effectOnMatureCrops": true,
+  "effectOnDeadCrops": true,
+  "effectOnForage": true,
+  "effectOnMossOnTree": true,
+  "effectOnBushForage": true,
+  "effectOnGreenRainBush": true,
+  "effectOnFruitTree": true,
+  "effectOnLewis": false,
+  "ignoreFlowers": true,
+  "protectGrowingTrees": false,
+  "toggleHotkey": "None",
+  "markNearestTileKey": "None",
+  "MarkNearestTileRange": 3
+}

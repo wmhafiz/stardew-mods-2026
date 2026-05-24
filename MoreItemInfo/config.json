@@ -1,0 +1,12 @@
+{
+  "ShowInventoryTooltips": true,
+  "ShowOnlyItemsInChests": false,
+  "ShowItemId": false,
+  "CopyQualityIdKey": "C",
+  "UseOfficialQualityNames": true,
+  "EnableLogging": false,
+  "TooltipX": 10,
+  "TooltipY": 10,
+  "TooltipWidth": 600,
+  "TooltipPadding": 20
+}

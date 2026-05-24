@@ -1,0 +1,14 @@
+{
+  "LowHealthSound": "drumkit0",
+  "LowHealthWarningMessage": "Low Health!",
+  "LowHealthWarningThreshhold": 40,
+  "CriticalHealthSound": "whistle",
+  "CriticalHealthWarningMessage": "Health CRITICAL",
+  "CriticalHealthWarningThreshhold": 20,
+  "AttentionInterval": 5,
+  "AttentionScreenGlow": true,
+  "AlertLocations": [
+    "UndergroundMine",
+    "VolcanoDungeon"
+  ]
+}

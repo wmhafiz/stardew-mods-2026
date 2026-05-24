@@ -1,0 +1,11 @@
+{
+  "ShowOwnNametag": true,
+  "ShowOtherPlayersNametags": true,
+  "ShowNPCNametags": false,
+  "ShowPetNametags": false,
+  "ShowAnimalNametags": false,
+  "NametagColor": "White",
+  "NametagYOffset": 100,
+  "BackgroundOpacity": 40,
+  "EnableFloatingAnimation": true
+}

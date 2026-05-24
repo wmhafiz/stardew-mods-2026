@@ -1,0 +1,14 @@
+{
+  "enable": true,
+  "toggleHotkey": "None",
+  "bagHotkey": "G",
+  "quickEatHotkey": "None",
+  "monitorHealth": true,
+  "monitorStamina": true,
+  "staminaThreshold": 25,
+  "healthThreshold": 25,
+  "foodPriority": "Prioritize_Lower_Recovery",
+  "autoReplenishBuff": false,
+  "BuffFoodLastInRecovery": false,
+  "FoodPriority": "Prioritize_Lower_Recovery"
+}
