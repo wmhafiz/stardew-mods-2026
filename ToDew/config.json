@@ -1,5 +1,5 @@
 {
-  "hotkey": "L, DPadRight",  // DPadRight - consolidated UI toggle
+  "hotkey": "DPadDown",
   "hotkeyList": "None",
   "secondaryCloseButton": "ControllerBack",
   "debug": false,

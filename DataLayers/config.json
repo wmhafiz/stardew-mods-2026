@@ -4,7 +4,7 @@
   "ColorScheme": "Default",
   "LegendAlphaOnHover": 0.2,
   "Controls": {
-    "ToggleLayer": "F2, DPadRight",  // DPadRight - consolidated UI toggle
+    "ToggleLayer": "F2, DPadRight",
     "PrevLayer": "LeftControl, LeftShoulder",
     "NextLayer": "RightControl, RightShoulder"
   },

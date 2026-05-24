@@ -2,7 +2,7 @@
   "Enabled": true,
   "AutomationInterval": 60,
   "Controls": {
-    "ToggleOverlay": "U, DPadRight"  // DPadRight - consolidated UI toggle
+    "ToggleOverlay": "U, DPadRight"
   },
   "ConnectorNames": [],
   "JunimoHutBehaviorForGems": "AutoDetect",

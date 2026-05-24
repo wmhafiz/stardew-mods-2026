@@ -1,7 +1,7 @@
 {
   "DefaultStackRange": "Location",
   "NearbyTileRange": 5,
-  "SendByCategoryKey": "C",  // Keyboard only
+  "SendByCategoryKey": "C",
   "AllowOverflowItems": true,
   "ShowCategoryNotifications": false,
   "ShowCacheNotifications": true,

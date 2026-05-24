@@ -1,5 +1,5 @@
 {
-  "ToggleBars": "X, DPadRight",  // DPadRight - consolidated UI toggle
+  "ToggleBars": "DPadLeft",
   "Position": {
     "X": 10,
     "Y": 0

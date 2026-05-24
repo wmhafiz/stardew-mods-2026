@@ -2,7 +2,7 @@
   "ThemeId": "Parchment",
   "ForceFullScreen": false,
   "Controls": {
-    "ToggleLookup": "F1",  // Keyboard only - F1 key
+    "ToggleLookup": "F1",
     "ToggleSearch": "LeftShift + F1",
     "ScrollUp": "Up",
     "ScrollDown": "Down",

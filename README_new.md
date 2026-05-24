@@ -1,7 +1,7 @@
 # Stardew Valley Mods - Optimized Configuration
 
 **Date:** 2025-05-24
-**Status:** Optimized for Steam Deck/Controller Play (v2 - No Vanilla Conflicts)
+**Status:** Optimized for Steam Deck/Controller Play (v3 - DPad Layout)
 
 ---
 
@@ -21,52 +21,40 @@ Xbox/Steam Deck Controller Layout:
       (none)   (pause)
 
    X    Y    A    B
-(tool) (Chst)(actn)(menu)
- vanilla  mod  vanilla vanilla
+(tool) (none)(actn)(menu)
+ vanilla none vanilla vanilla
 
- DPadRight - UI Toggle (multi-function)
- Press to cycle through:
- - Automate Overlay
- - ToDew (Todo List)
- - DataLayers
- - ExperienceBars
- - AutomaticTodoList
- - DepthsDisplay
+   DPadUp    - ChestsAnywhere (Open Chest Menu)
+   DPadLeft  - ExperienceBars (Toggle XP Bars)
+   DPadDown  - ToDew + AutomaticTodoList (Todo Lists)
+   DPadRight - DepthsDisplay + DataLayers + Automate (Overlays)
 
  R3 (RightStick click) - Quick Stack
 ```
 
 ---
 
-## Important Notes
+## DPad Controller Mappings
 
-**Vanilla Controls Preserved:**
-- **A** = Action / Use Tool (unchanged)
-- **B** = Inventory Menu (unchanged)
-- **X** = Switch Tools (unchanged)
-- **Y** = Crafting Menu → **Now Opens ChestsAnywhere**
-- **Start** = Pause Menu (unchanged)
-- **Back** = Map (unchanged)
-
-**Mod Controls Added:**
-- **Y** = ChestsAnywhere (replaces crafting menu - access crafting through inventory)
-- **DPadRight** = UI Toggle (consolidated button for multiple overlays)
-- **R3 (RightStick click)** = Quick Stack
+| Direction | Mod(s) | Function |
+|-----------|---------|----------|
+| **DPadUp** | ChestsAnywhere | Open Chest Menu (access any chest remotely) |
+| **DPadLeft** | ExperienceBars | Toggle XP Bars (show/hide skill progress) |
+| **DPadDown** | ToDew, AutomaticTodoList | Toggle Todo Lists (manual + auto tasks) |
+| **DPadRight** | DepthsDisplay, DataLayers, Automate | Toggle Overlays (mines info, farm layers, automation) |
 
 ---
 
 ## Essential Mods (With Controller Support)
 
-### ChestsAnywhere - Y Button
+### DPadUp - ChestsAnywhere
 
 **What it does:** Access any chest from anywhere in the world. Open, search, organize, and manage chests remotely.
 
 | Input | Key | Button |
 |-------|-----|--------|
 | Keyboard | B | - |
-| Controller | - | Y |
-
-**Note:** Replaces vanilla crafting menu. Access crafting through your inventory instead.
+| Controller | - | DPadUp |
 
 **Additional Controls:**
 - Left/LeftShoulder: Previous chest
@@ -74,7 +62,59 @@ Xbox/Steam Deck Controller Layout:
 
 ---
 
-### Quick Stack - RightStick Click (R3)
+### DPadLeft - ExperienceBars
+
+**What it does:** Shows experience bars for all skills (Farming, Mining, Foraging, Fishing, Combat, Luck).
+
+| Input | Key | Button |
+|-------|-----|--------|
+| Keyboard | X | - |
+| Controller | - | DPadLeft |
+
+**Usage:** Press to toggle visibility. Shows exact XP progress toward next level.
+
+---
+
+### DPadDown - ToDew + AutomaticTodoList
+
+**ToDew** - Manual todo/reminder list. Track daily tasks like watering, feeding animals, checking bundles.
+
+**AutomaticTodoList** - Auto-populated todo list that tracks:
+- Waterable crops
+- Harvestable crops
+- Ready machines
+- Daily quests
+- And more!
+
+| Input | Key | Button |
+|-------|-----|--------|
+| Keyboard | L / X | - |
+| Controller | - | DPadDown |
+
+Both mods share the same button - each shows its list in a different position.
+
+---
+
+### DPadRight - DepthsDisplay + DataLayers + Automate
+
+**DepthsDisplay** - In the mines, shows which ladder shaft goes down. No more guessing!
+
+**DataLayers** - Overlay showing crop water status, sprinkler coverage, tillable tiles, scarecrow range, junimo hut range.
+
+**Automate** - Connect machines to chests for automatic item transfer.
+
+| Input | Key | Button |
+|-------|-----|--------|
+| Keyboard | H / F2 / U | - |
+| Controller | - | DPadRight |
+
+**DataLayers Additional Controls (when overlay is open):**
+- LeftShoulder: Previous layer
+- RightShoulder: Next layer
+
+---
+
+### RightStick Click (R3) - Quick Stack
 
 **What it does:** Instantly stacks all items in your inventory into nearby chests.
 
@@ -87,187 +127,37 @@ Xbox/Steam Deck Controller Layout:
 
 ---
 
-### UI Toggle - DPadRight (Consolidated)
+## Vanilla Controls (Preserved)
 
-**What it does:** Single button that toggles multiple UI overlays. Each mod overlays differently so they don't conflict.
-
-| Mod | Keyboard | Controller |
-|-----|----------|------------|
-| **Automate** | U | DPadRight |
-| **ToDew** | L | DPadRight |
-| **DataLayers** | F2 | DPadRight |
-| **ExperienceBars** | X | DPadRight |
-| **AutomaticTodoList** | X | DPadRight |
-| **DepthsDisplay** | H | DPadRight |
-
-**How it works:**
-- Press DPadRight to toggle each overlay on/off
-- Each overlay appears in a different position on screen
-- Press again to toggle off
-- Mods remember their individual toggle state
-
----
-
-## Mod Descriptions (Keyboard & Controller)
-
-### ChestsAnywhere (Y Button)
-
-The ultimate chest management mod. Access any chest from anywhere:
-- Search across all chests
-- Organize items by category
-- Sort items with one button
-- Edit chest categories and names
-
-**Pro tip:** Use with MH Categories Chest for ultimate organization!
-
----
-
-### ConvenientInventory (RightStick)
-
-Quickly manage your inventory:
-- Press R3 to quick stack to nearby chests
-- Press Alt to favorite items (highlighted in gold)
-
-**Huge time saver:** No more dragging items one by one!
-
----
-
-### Automate (DPadRight)
-
-Set up automated farms:
-1. Place chest next to machine
-2. Press DPadRight to see overlay
-3. Connect chests to machines
-4. Machines auto-pull from chests and push output back
-
-**Great for:**
-- Kegs (automated wine/juice production)
-- Preserves Jars (automated pickles/jelly)
-- Furnaces (auto-smelting)
-- Crystalariums (auto-gem production)
-- And 50+ more machines!
-
----
-
-### ToDew (DPadRight)
-
-In-game todo/reminder list. Track daily tasks like watering, feeding animals, checking bundles.
-
-**Features:** Add recurring tasks, one-time tasks, check off completed items.
-
----
-
-### DataLayers (DPadRight)
-
-Overlay showing crop water status, sprinkler coverage, tillable tiles, scarecrow range, junimo hut range, and more.
-
-**Essential for:** Optimal farm layouts!
-
-**Additional Controls (when overlay is open):**
-- LeftShoulder: Previous layer
-- RightShoulder: Next layer
-
----
-
-### ExperienceBars (DPadRight)
-
-Shows experience bars for all skills (Farming, Mining, Foraging, Fishing, Combat, Luck).
-
-**Usage:** Press to toggle visibility. Shows exact XP progress toward next level.
-
----
-
-### AutomaticTodoList (DPadRight)
-
-Auto-populated todo list that tracks daily tasks automatically:
-- Waterable crops
-- Harvestable crops
-- Ready machines
-- Daily quests
-- And more!
-
----
-
-### DepthsDisplay (DPadRight)
-
-In the mines, shows which ladder shaft goes down. No more guessing!
-
----
-
-## Keyboard-Only Mods (No Controller Binding)
-
-### LookupAnything - F1
-
-Press F1 while hovering over ANY item, NPC, crop, or object to see detailed information:
-- Crop grow times, seasons, quality
-- NPC gift tastes, birthdays
-- Fish locations, seasons, difficulty
-- Item sell prices, recipes
-
----
-
-### MH Categories Chest - C
-
-Sends items to matching category chests. Example: Crops go to your "Crops" chest, tools to "Tools" chest.
-
-**Setup Required:** Create categories in MH Categories Chest mod and assign categories to your chests.
-
----
-
-### MH Custom Categories - Q
-
-Quickly add items to custom categories for organization.
-
----
-
-### CropEncyclopedia - F8
-
-Reference guide for all crops - seasons, grow times, prices, etc.
-
----
-
-### AutoHealAndEnergize - G
-
-Automatically eats food when health/stamina drops below 25%. Press G to open food bag manually.
-
----
-
-### ItsStardewTime - Delete
-
-Pause game time, control game speed. Great for when you need extra time in a day!
+| Button | Function |
+|--------|----------|
+| **A** | Action / Use Tool (unchanged) |
+| **B** | Inventory Menu (unchanged) |
+| **X** | Switch Tools (unchanged) |
+| **Y** | Crafting Menu (unchanged - or access via inventory) |
+| **Start** | Pause Menu (unchanged) |
+| **Back** | Map (unchanged) |
+| **LB/LT** | (varies by context) |
+| **RB/RT** | (varies by context) |
 
 ---
 
 ## Complete Controller Reference
 
-### Button Assignments
+### DPad Functions
+
+| Direction | Function | Mod |
+|-----------|----------|-----|
+| **DPadUp** | Open Chest Menu | ChestsAnywhere |
+| **DPadLeft** | Toggle XP Bars | ExperienceBars |
+| **DPadDown** | Toggle Todo Lists | ToDew, AutomaticTodoList |
+| **DPadRight** | Toggle Overlays | DepthsDisplay, DataLayers, Automate |
+
+### Other Mod Buttons
 
 | Button | Function | Mod |
 |--------|----------|-----|
-| **Y** | Open Chest Menu | ChestsAnywhere |
-| **DPadRight** | Toggle UI Overlay | Multiple (see below) |
 | **R3 (RightStick)** | Quick Stack | ConvenientInventory |
-
-### Vanilla Buttons (Unchanged)
-
-| Button | Vanilla Function |
-|--------|------------------|
-| **A** | Action / Use Tool |
-| **B** | Inventory Menu |
-| **X** | Switch Tools |
-| **Start** | Pause Menu |
-| **Back** | Map |
-| **LB/LT** | (varies by context) |
-| **RB/RT** | (varies by context) |
-
-### DPad Functions
-
-| Direction | Function |
-|-----------|----------|
-| **DPadUp** | (reserved for vanilla) |
-| **DPadDown** | (reserved for vanilla) |
-| **DPadLeft** | (reserved for vanilla) |
-| **DPadRight** | **UI Toggle** (multi-mod) |
 
 ---
 
@@ -288,6 +178,19 @@ Pause game time, control game speed. Great for when you need extra time in a day
 | **F2** | DataLayers | Toggle Data Layers |
 | **Delete** | ItsStardewTime | Freeze Time |
 | **Q** | MH Custom Categories | Quick Add |
+
+---
+
+## Keyboard-Only Mods (No Controller Binding)
+
+| Mod | Key | What It Does |
+|-----|-----|--------------|
+| **LookupAnything** | F1 | Press F1 on any item/NPC to see detailed info (crop times, gift tastes, prices, etc.) |
+| **MH Categories Chest** | C | Sends items to matching category chests |
+| **MH Custom Categories** | Q | Quick add items to custom categories |
+| **CropEncyclopedia** | F8 | Reference guide for all crops |
+| **AutoHealAndEnergize** | G | Auto-eats food when low health/stamina |
+| **ItsStardewTime** | Delete | Freeze time, control game speed |
 
 ---
 
@@ -321,69 +224,113 @@ Pause game time, control game speed. Great for when you need extra time in a day
 
 ---
 
-## UI Toggle Details
+## Mod Descriptions
 
-The DPadRight button consolidates multiple UI overlays. Each mod displays in a different screen position:
+### ChestsAnywhere (DPadUp)
 
-```
-+--------------------------+
-|  DataLayers (top-left)   |
-|                          |
-|         ToDew            |
-|      (bottom)            |
-|                          |
-|  ExperienceBars          |
-|   (top, under HUD)       |
-|                          |
-|   Automate Overlay       |
-|    (varies)              |
-|                          |
-|  AutomaticTodoList       |
-|   (custom position)      |
-|                          |
-|  DepthsDisplay           |
-|    (top-left)            |
-+--------------------------+
-```
+The ultimate chest management mod. Access any chest from anywhere:
+- Search across all chests
+- Organize items by category
+- Sort items with one button
+- Edit chest categories and names
 
-Since each overlay appears in a different location, you can have multiple open simultaneously without conflict.
+**Pro tip:** Use with MH Categories Chest for ultimate organization!
+
+---
+
+### ConvenientInventory (RightStick)
+
+Quickly manage your inventory:
+- Press R3 to quick stack to nearby chests
+- Press Alt to favorite items (highlighted in gold)
+
+**Huge time saver:** No more dragging items one by one!
+
+---
+
+### Automate (DPadRight)
+
+Set up automated farms:
+1. Place chest next to machine
+2. Press DPadRight to see overlay
+3. Connect chests to machines
+4. Machines auto-pull from chests and push output back
+
+**Great for:** Kegs, Preserves Jars, Furnaces, Crystalariums, and 50+ more machines!
+
+---
+
+### DataLayers (DPadRight)
+
+Essential for farm planning:
+- See which crops need water
+- Check sprinkler coverage
+- View tillable tiles
+- Display scarecrow/junimo hut ranges
+
+**Navigation:** Use LeftShoulder/RightShoulder to cycle through layers when overlay is open.
+
+---
+
+### ExperienceBars (DPadLeft)
+
+Shows XP progress for all skills at a glance. Toggle on/off anytime.
+
+---
+
+### ToDew + AutomaticTodoList (DPadDown)
+
+Two complementary todo systems:
+- **ToDew:** Add your own manual tasks and reminders
+- **AutomaticTodoList:** Auto-detects crops, machines, quests, and more
+
+---
+
+### DepthsDisplay (DPadRight)
+
+Never guess which mine shaft is the ladder again!
 
 ---
 
 ## Troubleshooting
 
-### DPadRight not working?
+### DPad buttons not working?
 
-Make sure SMAPI is installed and mods are loaded. Each mod responds to DPadRight independently.
+Make sure SMAPI is installed and mods are loaded. Each mod responds to its DPad button independently.
 
-### Want to access crafting menu?
+### Multiple mods on same button?
 
-Since Y is now ChestsAnywhere, access crafting through:
-1. Open inventory (B button)
-2. Click the crafting tab
+Each overlay appears in a different screen position, so you can have multiple open without conflict:
+- **ToDew** appears at bottom of screen
+- **AutomaticTodoList** at custom position
+- **DataLayers** at top-left
+- **DepthsDisplay** at top-left (different layer)
+- **Automate** varies by chest/machine position
 
-### How do I use LookupAnything on controller?
+### Want to use LookupAnything on controller?
 
-LookupAnything is keyboard-only (F1). You can:
-1. Use Steam Input to map F1 to a controller button
-2. Or use the in-game menu buttons to navigate
+LookupAnything is keyboard-only (F1). Use Steam Input to map F1 to a controller button if needed.
 
 ---
 
 ## Config Files Modified
 
-The following config.json files were updated with controller bindings:
+### DPad Mappings
 
-1. **ChestsAnywhere/config.json** - Y button
-2. **ConvenientInventory/config.json** - RightStick (R3)
-3. **Automate/config.json** - DPadRight
-4. **ToDew/config.json** - DPadRight
-5. **DataLayers/config.json** - DPadRight
-6. **ExperienceBars/config.json** - DPadRight
-7. **DepthsDisplay/config.json** - DPadRight
-8. **AutomaticTodoList/config.json** - DPadRight
+1. **ChestsAnywhere/config.json** - DPadUp
+2. **ExperienceBars/config.json** - DPadLeft
+3. **ToDew/config.json** - DPadDown
+4. **AutomaticTodoList/config.json** - DPadDown
+5. **DepthsDisplay/config.json** - DPadRight
+6. **DataLayers/config.json** - DPadRight
+7. **Automate/config.json** - DPadRight
 
-Keyboard-only (no controller binding):
+### Other Controller Bindings
+
+8. **ConvenientInventory/config.json** - RightStick (R3)
+
+### Keyboard-Only (No Controller)
+
 - LookupAnything (F1)
 - MH Categories Chest (C)
 - MH Custom Categories (Q)
@@ -396,8 +343,10 @@ Keyboard-only (no controller binding):
 ## Git History
 
 - **Commit 1 (9b8207d):** Original state - before keybinding optimization
-- **Commit 2 (8a9fa5b):** First optimization attempt (had conflicts with vanilla controls)
-- **Commit 3 (1008d1b):** v2 - Fixed controller conflicts, no vanilla button conflicts, consolidated UI toggle
+- **Commit 2 (8a9fa5b):** First optimization (had conflicts)
+- **Commit 3 (1008d1b):** v2 - Fixed conflicts, consolidated UI toggle
+- **Commit 4 (c5d293c):** README update
+- **Commit 5 (pending):** v3 - DPad layout (full DPad utilization)
 
 ---
 
