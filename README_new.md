@@ -397,7 +397,7 @@ Keyboard-only (no controller binding):
 
 - **Commit 1 (9b8207d):** Original state - before keybinding optimization
 - **Commit 2 (8a9fa5b):** First optimization attempt (had conflicts with vanilla controls)
-- **Commit 3 (pending):** v2 - No vanilla conflicts, consolidated UI toggle
+- **Commit 3 (1008d1b):** v2 - Fixed controller conflicts, no vanilla button conflicts, consolidated UI toggle
 
 ---
 
