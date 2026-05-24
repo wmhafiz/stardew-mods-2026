@@ -1,7 +1,7 @@
 # Stardew Valley Mods - Optimized Configuration
 
 **Date:** 2025-05-24
-**Status:** Optimized for Steam Deck/Controller Play
+**Status:** Optimized for Steam Deck/Controller Play (v2 - No Vanilla Conflicts)
 
 ---
 
@@ -10,42 +10,54 @@
 ```
 Xbox/Steam Deck Controller Layout:
 
-     LT         RT
-   (Crop)     (Automate)
-     +---------+
-     |         |
- LB  |   UP    |  RB (XP Bars)
-(L1) |  (DPad) | (R1)
-     | L U R D |
-    BACK     START
-  (Layers)  (FreezeTime)
+         LT         RT
+       (none)     (none)
+         +---------+
+         |         |
+      LB  |   UP    |  RB
+     (none) | (DPad) | (none)
+         | L U R D |
+        BACK     START
+      (none)   (pause)
 
    X    Y    A    B
- Todo Chest Bag  (game)
+(tool) (Chst)(actn)(menu)
+ vanilla  mod  vanilla vanilla
 
- R3 click (RightStick)
- Quick Stack / Auto Todo
- (Multi-purpose UI toggle)
+ DPadRight - UI Toggle (multi-function)
+ Press to cycle through:
+ - Automate Overlay
+ - ToDew (Todo List)
+ - DataLayers
+ - ExperienceBars
+ - AutomaticTodoList
+ - DepthsDisplay
+
+ R3 (RightStick click) - Quick Stack
 ```
 
 ---
 
-## Tier 1: Essential Mods (Must-Have)
+## Important Notes
 
-### Quick Stack - ConvenientInventory
+**Vanilla Controls Preserved:**
+- **A** = Action / Use Tool (unchanged)
+- **B** = Inventory Menu (unchanged)
+- **X** = Switch Tools (unchanged)
+- **Y** = Crafting Menu → **Now Opens ChestsAnywhere**
+- **Start** = Pause Menu (unchanged)
+- **Back** = Map (unchanged)
 
-**What it does:** Instantly stacks all items in your inventory into nearby chests. No more manually dragging items!
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | K | - |
-| Controller | - | RightStick (R3 click) |
-
-**Usage:** Press anywhere to quick stack. Also press Alt to favorite items.
+**Mod Controls Added:**
+- **Y** = ChestsAnywhere (replaces crafting menu - access crafting through inventory)
+- **DPadRight** = UI Toggle (consolidated button for multiple overlays)
+- **R3 (RightStick click)** = Quick Stack
 
 ---
 
-### ChestsAnywhere
+## Essential Mods (With Controller Support)
+
+### ChestsAnywhere - Y Button
 
 **What it does:** Access any chest from anywhere in the world. Open, search, organize, and manage chests remotely.
 
@@ -54,222 +66,208 @@ Xbox/Steam Deck Controller Layout:
 | Keyboard | B | - |
 | Controller | - | Y |
 
+**Note:** Replaces vanilla crafting menu. Access crafting through your inventory instead.
+
 **Additional Controls:**
 - Left/LeftShoulder: Previous chest
 - Right/RightShoulder: Next chest
-- Up/LeftTrigger: Previous category
-- Down/RightTrigger: Next category
-- End: Sort items
 
 ---
 
-### Lookup Anything
+### Quick Stack - RightStick Click (R3)
 
-**What it does:** Press F1 while hovering over ANY item, NPC, crop, or object to see detailed information including:
-- Crop grow times, seasons, quality
-- NPC gift tastes, birthdays
-- Fish locations, seasons, difficulty
-- Item sell prices, recipes
-- And much more!
+**What it does:** Instantly stacks all items in your inventory into nearby chests.
 
 | Input | Key | Button |
 |-------|-----|--------|
-| Keyboard | F1 | - |
-| Controller | - | LeftStick (L3 click) |
+| Keyboard | K | - |
+| Controller | - | RightStick (R3 click) |
 
-**Tip:** Hold Shift + F1 to search for items without hovering.
+**Usage:** Press anywhere (in inventory or gameplay) to quick stack items to nearby chests.
 
 ---
 
-### Send to Category - MH Categories Chest
+### UI Toggle - DPadRight (Consolidated)
 
-**What it does:** Sends items to matching category chests. Example: Crops go to your "Crops" chest, tools to "Tools" chest, etc.
+**What it does:** Single button that toggles multiple UI overlays. Each mod overlays differently so they don't conflict.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | C | - |
-| Controller | - | DPadLeft |
+| Mod | Keyboard | Controller |
+|-----|----------|------------|
+| **Automate** | U | DPadRight |
+| **ToDew** | L | DPadRight |
+| **DataLayers** | F2 | DPadRight |
+| **ExperienceBars** | X | DPadRight |
+| **AutomaticTodoList** | X | DPadRight |
+| **DepthsDisplay** | H | DPadRight |
 
-**Setup Required:** Create categories in MH Categories Chest mod and assign categories to your chests.
-
----
-
-### Depth Display - DepthsDisplay
-
-**What it does:** In the mines, shows which ladder shaft goes down. No more guessing!
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | H | - |
-| Controller | - | DPadUp |
+**How it works:**
+- Press DPadRight to toggle each overlay on/off
+- Each overlay appears in a different position on screen
+- Press again to toggle off
+- Mods remember their individual toggle state
 
 ---
 
-## Tier 2: Very Useful Mods
+## Mod Descriptions (Keyboard & Controller)
 
-### To-Do List - ToDew
+### ChestsAnywhere (Y Button)
 
-**What it does:** In-game todo/reminder list. Track daily tasks like watering, feeding animals, checking bundles.
+The ultimate chest management mod. Access any chest from anywhere:
+- Search across all chests
+- Organize items by category
+- Sort items with one button
+- Edit chest categories and names
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | L | - |
-| Controller | - | X |
+**Pro tip:** Use with MH Categories Chest for ultimate organization!
+
+---
+
+### ConvenientInventory (RightStick)
+
+Quickly manage your inventory:
+- Press R3 to quick stack to nearby chests
+- Press Alt to favorite items (highlighted in gold)
+
+**Huge time saver:** No more dragging items one by one!
+
+---
+
+### Automate (DPadRight)
+
+Set up automated farms:
+1. Place chest next to machine
+2. Press DPadRight to see overlay
+3. Connect chests to machines
+4. Machines auto-pull from chests and push output back
+
+**Great for:**
+- Kegs (automated wine/juice production)
+- Preserves Jars (automated pickles/jelly)
+- Furnaces (auto-smelting)
+- Crystalariums (auto-gem production)
+- And 50+ more machines!
+
+---
+
+### ToDew (DPadRight)
+
+In-game todo/reminder list. Track daily tasks like watering, feeding animals, checking bundles.
 
 **Features:** Add recurring tasks, one-time tasks, check off completed items.
 
 ---
 
-### Auto Todo List - AutomaticTodoList
+### DataLayers (DPadRight)
 
-**What it does:** Auto-populated todo list that tracks daily tasks automatically (watering, harvesting, machines ready, etc.)
+Overlay showing crop water status, sprinkler coverage, tillable tiles, scarecrow range, junimo hut range, and more.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | X | - |
-| Controller | - | RightStick (R3 click) |
+**Essential for:** Optimal farm layouts!
 
-**Note:** Shares RightStick with Quick Stack - works in different contexts (inventory vs gameplay).
+**Additional Controls (when overlay is open):**
+- LeftShoulder: Previous layer
+- RightShoulder: Next layer
 
 ---
 
-### XP Bars - ExperienceBars
+### ExperienceBars (DPadRight)
 
-**What it does:** Shows experience bars for all skills (Farming, Mining, Foraging, Fishing, Combat, Luck).
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | X | - |
-| Controller | - | RightShoulder (R1) |
+Shows experience bars for all skills (Farming, Mining, Foraging, Fishing, Combat, Luck).
 
 **Usage:** Press to toggle visibility. Shows exact XP progress toward next level.
 
 ---
 
-### Auto-Heal Bag - AutoHealAndEnergize
+### AutomaticTodoList (DPadRight)
 
-**What it does:** Automatically eats food when health/stamina drops below threshold. Press to open your food bag.
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | G | - |
-| Controller | - | A |
-
-**Features:**
-- Auto-eats when low (25% threshold)
-- Can prioritize different food types
-- Press G anytime to manually open food bag
+Auto-populated todo list that tracks daily tasks automatically:
+- Waterable crops
+- Harvestable crops
+- Ready machines
+- Daily quests
+- And more!
 
 ---
 
-### Automate
+### DepthsDisplay (DPadRight)
 
-**What it does:** Connect machines to chests for automatic item transfer. Machines pull from chests and push output back.
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | U | - |
-| Controller | - | RightTrigger (RT) |
-
-**How to Use:**
-1. Place chest next to machine
-2. Press U to see overlay
-3. Connect chests to machines
-4. Machines auto-process items!
+In the mines, shows which ladder shaft goes down. No more guessing!
 
 ---
 
-## Tier 3: Nice to Have
+## Keyboard-Only Mods (No Controller Binding)
 
-### Crop Encyclopedia
+### LookupAnything - F1
 
-**What it does:** Reference guide for all crops - seasons, grow times, prices, etc.
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | F8 | - |
-| Controller | - | LeftTrigger (LT) |
-
----
-
-### Data Layers
-
-**What it does:** Overlay showing crop water status, sprinkler coverage, tillable tiles, and more.
-
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | F2 | - |
-| Controller | - | Back |
-
-**Additional Controls:**
-- LeftControl/LeftShoulder: Previous layer
-- RightControl/RightShoulder: Next layer
+Press F1 while hovering over ANY item, NPC, crop, or object to see detailed information:
+- Crop grow times, seasons, quality
+- NPC gift tastes, birthdays
+- Fish locations, seasons, difficulty
+- Item sell prices, recipes
 
 ---
 
-### Freeze Time - ItsStardewTime
+### MH Categories Chest - C
 
-**What it does:** Pause game time, control game speed. Great for when you need extra time in a day!
+Sends items to matching category chests. Example: Crops go to your "Crops" chest, tools to "Tools" chest.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | Delete | - |
-| Controller | - | Start |
+**Setup Required:** Create categories in MH Categories Chest mod and assign categories to your chests.
 
 ---
 
-### Quick Add Categories - MH Custom Categories
+### MH Custom Categories - Q
 
-**What it does:** Quickly add items to custom categories for organization.
+Quickly add items to custom categories for organization.
 
-| Input | Key | Button |
-|-------|-----|--------|
-| Keyboard | Q | - |
-| Controller | - | DPadDown |
+---
+
+### CropEncyclopedia - F8
+
+Reference guide for all crops - seasons, grow times, prices, etc.
+
+---
+
+### AutoHealAndEnergize - G
+
+Automatically eats food when health/stamina drops below 25%. Press G to open food bag manually.
+
+---
+
+### ItsStardewTime - Delete
+
+Pause game time, control game speed. Great for when you need extra time in a day!
 
 ---
 
 ## Complete Controller Reference
 
-### Face Buttons
+### Button Assignments
 
-| Button | Mod | Action |
-|--------|-----|--------|
-| **X** | ToDew | Open To-Do List |
-| **Y** | ChestsAnywhere | Open Chest Menu |
-| **A** | AutoHealAndEnergize | Open Food Bag |
-| **B** | (reserved) | Vanilla game interactions |
+| Button | Function | Mod |
+|--------|----------|-----|
+| **Y** | Open Chest Menu | ChestsAnywhere |
+| **DPadRight** | Toggle UI Overlay | Multiple (see below) |
+| **R3 (RightStick)** | Quick Stack | ConvenientInventory |
 
-### Shoulder Buttons
+### Vanilla Buttons (Unchanged)
 
-| Button | Mod | Action |
-|--------|-----|--------|
-| **LeftTrigger (LT)** | CropEncyclopedia | Open Crop Info |
-| **RightTrigger (RT)** | Automate | Toggle Automation Overlay |
-| **LeftShoulder (LB)** | DataLayers | Previous Layer (when overlay open) |
-| **RightShoulder (RB)** | ExperienceBars | Toggle XP Bars |
+| Button | Vanilla Function |
+|--------|------------------|
+| **A** | Action / Use Tool |
+| **B** | Inventory Menu |
+| **X** | Switch Tools |
+| **Start** | Pause Menu |
+| **Back** | Map |
+| **LB/LT** | (varies by context) |
+| **RB/RT** | (varies by context) |
 
-### D-Pad
+### DPad Functions
 
-| Button | Mod | Action |
-|--------|-----|--------|
-| **DPadUp** | DepthsDisplay | Toggle Depth Display |
-| **DPadLeft** | MH Categories Chest | Send to Category |
-| **DPadDown** | MH Custom Categories | Quick Add |
-
-### Stick Buttons
-
-| Button | Mod | Action |
-|--------|-----|--------|
-| **LeftStick (L3)** | LookupAnything | Info Lookup |
-| **RightStick (R3)** | ConvenientInventory / AutomaticTodoList | Quick Stack (in inventory) / Toggle Todo (gameplay) |
-
-### System Buttons
-
-| Button | Mod | Action |
-|--------|-----|--------|
-| **Back** | DataLayers | Toggle Data Layers |
-| **Start** | ItsStardewTime | Freeze Time |
+| Direction | Function |
+|-----------|----------|
+| **DPadUp** | (reserved for vanilla) |
+| **DPadDown** | (reserved for vanilla) |
+| **DPadLeft** | (reserved for vanilla) |
+| **DPadRight** | **UI Toggle** (multi-mod) |
 
 ---
 
@@ -323,138 +321,83 @@ Xbox/Steam Deck Controller Layout:
 
 ---
 
-## Mod Descriptions - Detailed
+## UI Toggle Details
 
-### ChestsAnywhere
+The DPadRight button consolidates multiple UI overlays. Each mod displays in a different screen position:
 
-The ultimate chest management mod. Access any chest from anywhere:
-- Search across all chests
-- Organize items by category
-- Sort items with one button
-- Edit chest categories and names
+```
++--------------------------+
+|  DataLayers (top-left)   |
+|                          |
+|         ToDew            |
+|      (bottom)            |
+|                          |
+|  ExperienceBars          |
+|   (top, under HUD)       |
+|                          |
+|   Automate Overlay       |
+|    (varies)              |
+|                          |
+|  AutomaticTodoList       |
+|   (custom position)      |
+|                          |
+|  DepthsDisplay           |
+|    (top-left)            |
++--------------------------+
+```
 
-**Pro tip:** Use with MH Categories Chest for ultimate organization!
-
----
-
-### LookupAnything
-
-Press F1 on anything to learn:
-- **Crops:** Grow time, seasons, quality, profit per day
-- **Fish:** Locations, seasons, difficulty, weather conditions
-- **NPCs:** Gift tastes (love/like/hate), birthday, heart level
-- **Items:** Sell price, uses, recipes required
-- **Buildings:** Cost, upgrade requirements
-
-**Essential for:** Planning your farm, maximizing profits, social progression.
-
----
-
-### Automate
-
-Set up automated farms:
-1. Place chest next to machine
-2. Press U to see connections
-3. Machines auto-pull from chests and push output back
-
-**Great for:**
-- Kegs (automated wine/juice production)
-- Preserves Jars (automated pickles/jelly)
-- Furnaces (auto-smelting)
-- Crystalariums (auto-gem production)
-- And 50+ more machines!
-
----
-
-### ConvenientInventory
-
-Quickly manage your inventory:
-- Press K to quick stack to nearby chests
-- Press Alt to favorite items (highlighted in gold)
-- Auto-organize option available
-
-**Huge time saver:** No more dragging items one by one!
-
----
-
-### ToDew
-
-Track your daily tasks:
-- Water crops (auto-detected)
-- Feed animals (auto-detected)
-- Check bundles (auto-detected)
-- Custom tasks you add
-
-**Never forget:** Birthdays, festivals, harvest days!
-
----
-
-### AutoHealAndEnergize
-
-Survival made easy:
-- Auto-eats food when health < 25%
-- Auto-eats food when stamina < 25%
-- Press G to open food bag manually
-
-**Perfect for:** Mining, combat, lazy farming!
-
----
-
-### DataLayers
-
-Plan your farm efficiently:
-- See which crops need water
-- Check sprinkler coverage
-- View tillable tiles
-- Show scarecrow coverage
-- Display junimo hut range
-
-**Essential for:** Optimal farm layouts!
+Since each overlay appears in a different location, you can have multiple open simultaneously without conflict.
 
 ---
 
 ## Troubleshooting
 
-### Keybinds not working on controller?
+### DPadRight not working?
 
-1. Make sure SMAPI is installed and mods are loaded
-2. Check that the config.json has the controller button listed
-3. Some mods require you to be in specific contexts (e.g., in a menu)
+Make sure SMAPI is installed and mods are loaded. Each mod responds to DPadRight independently.
 
-### Want to change a keybind?
+### Want to access crafting menu?
 
-Edit the mod's config.json file. Format is usually:
-- Single key: `"Key": "K"`
-- Multiple keys: `"Key": "K, RightStick"` (keyboard AND controller)
+Since Y is now ChestsAnywhere, access crafting through:
+1. Open inventory (B button)
+2. Click the crafting tab
 
-### Conflicting keybinds?
+### How do I use LookupAnything on controller?
 
-The current configuration has been optimized to avoid conflicts. If you add new mods, check this reference to avoid conflicts.
+LookupAnything is keyboard-only (F1). You can:
+1. Use Steam Input to map F1 to a controller button
+2. Or use the in-game menu buttons to navigate
 
 ---
 
-## Changelog
+## Config Files Modified
 
-### 2025-05-24 - Optimized Configuration
+The following config.json files were updated with controller bindings:
 
-- Added native controller button bindings to 12+ mods
-- Resolved keybinding conflicts between mods
-- Reorganized for Steam Deck/controller play
-- Documented all important mods and their functions
-- Created before/after git commits for easy rollback
+1. **ChestsAnywhere/config.json** - Y button
+2. **ConvenientInventory/config.json** - RightStick (R3)
+3. **Automate/config.json** - DPadRight
+4. **ToDew/config.json** - DPadRight
+5. **DataLayers/config.json** - DPadRight
+6. **ExperienceBars/config.json** - DPadRight
+7. **DepthsDisplay/config.json** - DPadRight
+8. **AutomaticTodoList/config.json** - DPadRight
+
+Keyboard-only (no controller binding):
+- LookupAnything (F1)
+- MH Categories Chest (C)
+- MH Custom Categories (Q)
+- CropEncyclopedia (F8)
+- AutoHealAndEnergize (G)
+- ItsStardewTime (Delete)
 
 ---
 
 ## Git History
 
 - **Commit 1 (9b8207d):** Original state - before keybinding optimization
-  - All mods with original configurations
-  - See README_old.md for original keybinding state
-
-- **Commit 2 (pending):** Optimized configuration
-  - Controller button bindings added
-  - Conflicts resolved
-  - This README (README_new.md)
+- **Commit 2 (8a9fa5b):** First optimization attempt (had conflicts with vanilla controls)
+- **Commit 3 (pending):** v2 - No vanilla conflicts, consolidated UI toggle
 
 ---
 

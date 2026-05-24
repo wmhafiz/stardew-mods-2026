@@ -8,7 +8,7 @@
   "ReopenLastChest": true,
   "DefaultCategory": null,
   "Controls": {
-    "Toggle": "B, Y",
+    "Toggle": "B, Y",  // Y replaces crafting menu - opens chest menu instead
     "PrevChest": "Left, LeftShoulder",
     "NextChest": "Right, RightShoulder",
     "PrevCategory": "Up, LeftTrigger",

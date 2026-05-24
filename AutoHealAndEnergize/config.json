@@ -1,7 +1,7 @@
 {
   "enable": true,
   "toggleHotkey": "None",
-  "bagHotkey": "G, A",
+  "bagHotkey": "G",  // Keyboard only
   "quickEatHotkey": "None",
   "monitorHealth": true,
   "monitorStamina": true,

@@ -3,7 +3,7 @@
   "HudAnchor": "TopLeft",
   "HudMargin": 20,
   "GuiScale": 1.0,
-  "ToggleKey": "H, DPadUp",
+  "ToggleKey": "H, DPadRight",  // DPadRight - consolidated UI toggle
   "FilterMenuKey": "R",
   "HudFilterActive": false,
   "HudFilterIncludeNames": [],

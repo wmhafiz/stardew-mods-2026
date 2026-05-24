@@ -1,6 +1,6 @@
 {
   "IsPanelVisible": false,
-  "ToggleTodoListKeybind": "X, RightStick",
+  "ToggleTodoListKeybind": "X, DPadRight",  // DPadRight - consolidated UI toggle
   "PanelPosition": "10, 800",
   "VisibleItemCount": 10,
   "CheckBirthdays": true,

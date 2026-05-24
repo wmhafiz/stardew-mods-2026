@@ -45,7 +45,7 @@
   "RelativeTimeSpeed": true,
   "Keys": {
     "VoteForPause": "Pause, Home",
-    "FreezeTime": "Delete, Start",
+    "FreezeTime": "Delete",  // Keyboard only - Start button is game pause
     "IncreaseTickInterval": "PageDown",
     "DecreaseTickInterval": "PageUp"
   },

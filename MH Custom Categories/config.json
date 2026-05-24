@@ -3,7 +3,7 @@
   "EnableDebugLogs": false,
   "AutoReloadOnFileChange": true,
   "OpenEditorKey": "F6",
-  "QuickAddKey": "Q, DPadDown",
+  "QuickAddKey": "Q",  // Keyboard only
   "BatchAddKey": "Y",
   "DifferentiateByQuality": false,
   "CreateDefaultCategories": false,
